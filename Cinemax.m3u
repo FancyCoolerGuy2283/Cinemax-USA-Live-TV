@@ -7,5 +7,5 @@ http://23.237.104.106:8080/USA_CINEMAX_WEST/index.m3u8
 http://restream-live.realiptv.to:8080/live/monstercable/Dq6jjknxCr/81382.ts
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/ActionMax_logo.svg/960px-ActionMax_logo.svg.png", ActionMax
 http://restream-live.realiptv.to:8080/live/monstercable/Dq6jjknxCr/81383.ts
-#EXTINF:-1 tvg-logo="https://i.imgur.com/GfsmfGK.png", LatinoMax
+#EXTINF:-1 tvg-logo="https://i.imgur.com/GfsmfGK.png", MaxLatino
 http://restream-live.realiptv.to:8080/live/monstercable/Dq6jjknxCr/553422.ts
